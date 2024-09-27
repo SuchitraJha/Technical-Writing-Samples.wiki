@@ -1,1 +1,1 @@
-HI This is my Technical writing Portfolio!
+Hi, this is my Technical Writing Portfolio!
