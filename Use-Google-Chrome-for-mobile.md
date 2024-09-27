@@ -20,14 +20,27 @@ Google Chrome is available in most andriod mobiles.
 ### Install Google Chrome (if not already installed)
 
 1. Open **Google Play Store**.
-1. In the Search bar type **Google Chrome**. 
-1. Select **Google Chrome from display results.
+1. In the Search-bar type **Google Chrome**. 
+1. Select **Google Chrome** from display results.
 1. Tap **Install**.
 1. After the installation, **Google Chrome** is ready to use.
 
 ### How to use google chrome
 
-1. Open Google Chrome.
-2. In the search bar type any topic you want to search and press enter.
+#### Search using Google Chrome
+
+1. Open **Google Chrome**.
+2. In the search-bar type or you can voice search any topic you want to search and press enter.
 3. You will get search results.
+
+#### Use Google Chrome in Incognito mode
+
+1. Open **Google Chrome**.
+2. Tap 3 dots on the right side top.
+3. Select New Incognito tab.
+4. You can now search in Incognito mode.
+
+
+
+
 
