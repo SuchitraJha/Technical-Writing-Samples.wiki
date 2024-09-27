@@ -9,7 +9,7 @@ Google Chrome is a most widely used free internet browser developed by google, w
 
 - **Speed:** The speed of loading a single page is quick, but users need browsers that can efficiently load pages with large amounts of data. Google Chrome excels at handling pages with heavy data, graphics, ads, or videos. It is also efficient in managing multiple tabs without significant slowdowns, making it a preferred choice for speed.
 - **Simplicity:** Google Chrome’s clean, minimalistic, and easy to use design appeals to users of all ages. The simple layout makes navigation easy, and the address bar also functions as a search bar for convenience.
-- **Security:** Google Chrome keeps you safe with regular update to fix security risks and warns you about unsafe websites. Incognito mode doesn’t save your browsing history, offering privacy. You can also control what information, like your location, is shared with websites.
+- **Security:** Google Chrome keeps you safe with regular update to fix security risks and warns you about unsafe websites. Incognito mode doesn’t save your browsing history, offering privacy. You can also control what information, like your location and camera is shared with websites.
 - **Extensions and Add-on:** Google Chrome was one of the first browsers to introduce a web store with a wide range of extensions, add-ons, and themes. These tools allow users to customize their browsing experience.
 
 ## Install Google Chrome for android
