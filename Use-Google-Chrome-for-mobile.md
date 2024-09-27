@@ -18,9 +18,17 @@ Google Chrome is a most widely used free internet browser developed by google, w
 Google Chrome is available in most andriod mobiles.
 - you can search chrome in home screen if not available you can search in all apps.
 
-Install google chrome if not installed.
-1. Open Google Play Store
-1. Search Google Chrome 
-1. Tap Install
+### Install google chrome if not installed.
 
+1. Open Google Play Store.
+1. In the Search bar type Google Chrome. 
+1. Select Google Chrome from display results.
+1. Tap Install.
+1. Google chrome gets installed successfully.
+
+### How to use google chrome
+
+1. Open Google Chrome.
+2. In the search bar type any topic you want to search and hit enter.
+3. You will get search results.
 
