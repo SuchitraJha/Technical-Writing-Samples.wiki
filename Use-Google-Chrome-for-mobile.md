@@ -28,6 +28,6 @@ Google Chrome is available in most andriod mobiles.
 ### How to use google chrome
 
 1. Open Google Chrome.
-2. In the search bar type any topic you want to search and hit enter.
+2. In the search bar type any topic you want to search and press enter.
 3. You will get search results.
 
