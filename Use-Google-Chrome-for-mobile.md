@@ -12,28 +12,33 @@ Google Chrome is a most widely used free internet browser developed by google, w
 - **Security:** Google Chrome keeps you safe with regular update to fix security risks and warns you about unsafe websites. Incognito mode doesn’t save your browsing history, offering privacy. You can also control what information, like your location and camera is shared with websites.
 - **Extensions and Add-on:** Google Chrome was one of the first browsers to introduce a web store with a wide range of extensions, add-ons, and themes. These tools allow users to customize their browsing experience.
 
-## Install Google Chrome for android
+## Install Google Chrome for Mobile
 
-Google Chrome is available in most andriod mobiles.
-- you can search chrome in home screen if not available you can search in all apps.
+### Andriod
+Google chrome is preinstalled in android. If it is not installed, install google chrome.
 
-### Install Google Chrome (if not already installed)
-
-1. Open **Google Play Store**.
-1. In the Search-bar type **Google Chrome**. 
-1. Select **Google Chrome** from display results.
+1. Open the **Google Play Store**.
+1. In the Search-bar type **Google Chrome** and tap Search. 
+1. Select **Google Chrome** from the search results.
 1. Tap **Install**.
 1. After the installation, **Google Chrome** is ready to use.
+Once installed, tap Open to launch Google Chrome.
 
-### How to use google chrome
+### IOS
 
-#### Search using Google Chrome
+1. Open the **App Store**.
+1. In the search bar, type Google Chrome and tap Search.
+1. Select **Google Chrome** from the search results.
+1. Tap **Get **(or the cloud icon) to install the app.
+1. Once installed, tap **Open** to launch Google Chrome.
+
+## Search using Google Chrome
 
 1. Open **Google Chrome**.
 2. In the search-bar type or you can voice search any topic you want to search and press enter.
 3. You will get search results.
 
-#### Use Google Chrome in Incognito mode
+##Use Google Chrome in Incognito mode
 
 1. Open **Google Chrome**.
 2. Tap 3 dots on the right side top.
