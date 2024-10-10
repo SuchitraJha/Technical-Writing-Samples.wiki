@@ -87,8 +87,13 @@ Or
 
 ## Delete browsing history
 
-Tap Clear Browsing Data, select what to clear (e.g., browsing history, cookies).
-Tap Clear Data.
+1. Tap **Delete browsing data**.
+1. Select what to clear (e.g., browsing history, cookies) and select time range.
+1. Tap **Delete Data**.
+
+
+
+
 
 
 
