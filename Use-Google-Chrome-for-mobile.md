@@ -35,13 +35,13 @@ Once installed, tap Open to launch Google Chrome.
 ## Search using Google Chrome
 
 1. Open **Google Chrome**.
-2. In the search-bar type or you can voice search any topic you want to search and press enter.
+2. In the adress bar type your search query or tap the Microphone icon to use voice search and press enter.
 3. You will get search results.
 
 ## Use Google Chrome in Incognito mode
 
 1. Open **Google Chrome**.
-2. Tap 3 dots on the right side top.
+2. Tap the Menu icon(three dots on top right).
 3. Select New Incognito tab.
 4. You can now search in Incognito mode.
 
@@ -54,9 +54,45 @@ Once installed, tap Open to launch Google Chrome.
 
 ### View your bookmarks
 
-1. Tap the Menu icon 
+1. Tap the Menu icon(three dots on top right).
 1. Select Bookmarks.
 1. You can see all your bookmarks now.
+
+## Managing Tabs
+
+### Opening a New Tab
+
+1. Tap the Tabs icon (a square with a number).
+1. Tap the + icon to open a new tab.
+
+Or
+
+1. Tap the Menu icon(three dots on top right).
+1. Tap **New tab**.
+
+### Switching Between Tabs
+
+1. Tap the Tabs icon.
+1. Tap the tab you want to view.
+
+### Closing a Tab
+
+1. Tap the Tabs icon.
+1. Tap the X on the tab.
+
+## View history in Google Chrome
+
+1. Tap the Menu icon(three dots on top right).
+1. Tap History to view your browsing and watch history.
+
+## Delete browsing history
+
+Tap Clear Browsing Data, select what to clear (e.g., browsing history, cookies).
+Tap Clear Data.
+
+
+
+
 
 
 
