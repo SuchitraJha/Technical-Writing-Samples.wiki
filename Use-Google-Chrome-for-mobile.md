@@ -38,12 +38,28 @@ Once installed, tap Open to launch Google Chrome.
 2. In the search-bar type or you can voice search any topic you want to search and press enter.
 3. You will get search results.
 
-##Use Google Chrome in Incognito mode
+## Use Google Chrome in Incognito mode
 
 1. Open **Google Chrome**.
 2. Tap 3 dots on the right side top.
 3. Select New Incognito tab.
 4. You can now search in Incognito mode.
+
+## Bookmarking 
+
+### Bookmarking a page
+
+1. Open the page you want to bookmark.
+1. Tap Bookmark(star icon) present on top next to adress bar.
+
+### View your bookmarks
+
+1. Tap the Menu icon 
+1. Select Bookmarks.
+1. You can see all your bookmarks now.
+
+
+
 
 
 
