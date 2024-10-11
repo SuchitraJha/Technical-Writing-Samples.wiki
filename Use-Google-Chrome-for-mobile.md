@@ -29,7 +29,7 @@ Once installed, tap Open to launch Google Chrome.
 1. Open the **App Store**.
 1. In the search bar, type Google Chrome and tap Search.
 1. Select **Google Chrome** from the search results.
-1. Tap **Get **(or the cloud icon) to install the app.
+1. Tap **Get**(or the cloud icon) to install the app.
 1. Once installed, tap **Open** to launch Google Chrome.
 
 ## Search using Google Chrome
@@ -41,49 +41,49 @@ Once installed, tap Open to launch Google Chrome.
 ## Use Google Chrome in Incognito mode
 
 1. Open **Google Chrome**.
-2. Tap the Menu icon(three dots on top right).
-3. Select New Incognito tab.
-4. You can now search in Incognito mode.
+2. Tap the **Menu icon**(three dots on top right).
+3. Select **New Incognito tab**.
+4. You can now search in **Incognito mode**.
 
 ## Bookmarking 
 
 ### Bookmarking a page
 
 1. Open the page you want to bookmark.
-1. Tap Bookmark(star icon) present on top next to adress bar.
+1. Tap **Bookmark**(star icon) present at next to adress bar.
 
 ### View your bookmarks
 
-1. Tap the Menu icon(three dots on top right).
-1. Select Bookmarks.
+1. Tap the **Menu icon**(three dots on top right).
+1. Select **Bookmarks**.
 1. You can see all your bookmarks now.
 
 ## Managing Tabs
 
 ### Opening a New Tab
 
-1. Tap the Tabs icon (a square with a number).
-1. Tap the + icon to open a new tab.
+1. Tap the **Tabs icon** (a square with a number).
+1. Tap the **+** icon to open a new tab.
 
 Or
 
-1. Tap the Menu icon(three dots on top right).
+1. Tap the **Menu icon**(three dots on top right).
 1. Tap **New tab**.
 
 ### Switching Between Tabs
 
-1. Tap the Tabs icon.
+1. Tap the **Tabs icon**(a square with a number).
 1. Tap the tab you want to view.
 
 ### Closing a Tab
 
-1. Tap the Tabs icon.
-1. Tap the X on the tab.
+1. Tap the **Tabs icon**(a square with a number).
+1. Tap the **X** on the tab.
 
 ## View history in Google Chrome
 
-1. Tap the Menu icon(three dots on top right).
-1. Tap History to view your browsing and watch history.
+1. Tap the **Menu icon**(three dots on top right).
+1. Tap **History** to view your browsing and watch history.
 
 ## Delete browsing history
 
