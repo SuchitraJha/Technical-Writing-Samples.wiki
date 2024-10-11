@@ -21,8 +21,7 @@ Google chrome is preinstalled in android. If it is not installed, install google
 1. In the Search-bar type **Google Chrome** and tap Search. 
 1. Select **Google Chrome** from the search results.
 1. Tap **Install**.
-1. After the installation, **Google Chrome** is ready to use.
-Once installed, tap Open to launch Google Chrome.
+1. Once installed, tap **Open** to launch Google Chrome.
 
 ### IOS
 
@@ -32,29 +31,40 @@ Once installed, tap Open to launch Google Chrome.
 1. Tap **Get**(or the cloud icon) to install the app.
 1. Once installed, tap **Open** to launch Google Chrome.
 
+## Basic Navigation
+Address Bar: Enter URLs or search keywords directly here.
+
+Home Button: Takes you back to your home page.
+
+Menu icon (Three vertical Dots): To access more features such as bookmarks, history, and settings.
+
+Tab icon (A square with a number): Displays a visual overview of all the currently open tabs.
+
+Bookmark icon(Star): Used to bookmark a page.
+
 ## Search using Google Chrome
 
 1. Open **Google Chrome**.
-2. In the adress bar type your search query or tap the Microphone icon to use voice search and press enter.
+2. In the adress bar type your search keyword or tap the Microphone icon to use voice search and press enter.
 3. You will get search results.
 
 ## Use Google Chrome in Incognito mode
 
 1. Open **Google Chrome**.
-2. Tap the **Menu icon**(three dots on top right).
+2. Tap the **Menu icon**.
 3. Select **New Incognito tab**.
-4. You can now search in **Incognito mode**.
+4. You can now search in incognito mode.
 
 ## Bookmarking 
 
 ### Bookmarking a page
 
 1. Open the page you want to bookmark.
-1. Tap **Bookmark**(star icon) present at next to adress bar.
+1. Tap **Bookmark icon** present next to address bar.
 
 ### View your bookmarks
 
-1. Tap the **Menu icon**(three dots on top right).
+1. Tap the **Menu icon**(three vertical dots).
 1. Select **Bookmarks**.
 1. You can see all your bookmarks now.
 
@@ -62,27 +72,27 @@ Once installed, tap Open to launch Google Chrome.
 
 ### Opening a New Tab
 
-1. Tap the **Tabs icon** (a square with a number).
-1. Tap the **+** icon to open a new tab.
+1. Tap the **Tabs icon**.
+1. Tap the **+** to open a new tab.
 
 Or
 
-1. Tap the **Menu icon**(three dots on top right).
+1. Tap the **Menu icon**.
 1. Tap **New tab**.
 
 ### Switching Between Tabs
 
-1. Tap the **Tabs icon**(a square with a number).
+1. Tap the **Tabs icon**.
 1. Tap the tab you want to view.
 
 ### Closing a Tab
 
-1. Tap the **Tabs icon**(a square with a number).
+1. Tap the **Tabs icon**.
 1. Tap the **X** on the tab.
 
 ## View history in Google Chrome
 
-1. Tap the **Menu icon**(three dots on top right).
+1. Tap the **Menu icon**.
 1. Tap **History** to view your browsing and watch history.
 
 ## Delete browsing history
